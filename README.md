@@ -1,7 +1,10 @@
-# OGH_Numericon
+# OGH Numericon
 A non-profit side project determined to create a community-maintained, comprehensive stat calculator for Overgeared Hero.
 
-Disclaimer:
+# Access the live web app here: 
+https://oghnumericon.appsmith.com/app/ogh-numericon-ehp-v0-1/ehp-calculator-v0-1-6b1eec53c4a413ff499e14c8
+
+#Disclaimer:
 OGH Numericon is an independent, unofficial community project created to analyze and calculate gameplay mechanics in Overgeared Hero.
 It is not affiliated with, endorsed by, or sponsored by 5minlab Corp. or the developers of Overgeared Hero.
 All game-related names, trademarks, and other intellectual property remain the property of their respective owners. This project does not claim ownership of such material.
