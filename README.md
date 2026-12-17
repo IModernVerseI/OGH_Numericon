@@ -10,3 +10,7 @@ It is not affiliated with, endorsed by, or sponsored by 5minlab Corp. or the dev
 All game-related names, trademarks, and other intellectual property remain the property of their respective owners. This project does not claim ownership of such material.
 The MIT License applies to original source code and other original project materials, unless otherwise specified. 
 Third-party materials and intellectual property are excluded and remain subject to their respective rights and licenses.
+
+# Known quirks:
+1. The effect of multiple shields activating on the same attack and reaching a block amount of 100 or more isn't clear.
+   It is currently assumed that the game allows that, but it will likely be capped at 75%.
