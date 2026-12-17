@@ -1,2 +1,8 @@
 # OGH_Numericon
-A non-profit side-project determined to create a community-maintained comprehensive stat calculator for Overgeared Hero.
+A non-profit side project determined to create a community-maintained, comprehensive stat calculator for Overgeared Hero.
+
+OGH Numericon is an independent, unofficial community project created to analyze and calculate gameplay mechanics in Overgeared Hero.
+It is not affiliated with, endorsed by, or sponsored by 5minlab Corp. or the developers of Overgeared Hero.
+All game-related names, trademarks, and other intellectual property remain the property of their respective owners. This project does not claim ownership of such material.
+The MIT License applies to original source code and other original project materials, unless otherwise specified. 
+Third-party materials and intellectual property are excluded and remain subject to their respective rights and licenses.
