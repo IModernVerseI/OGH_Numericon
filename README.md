@@ -4,6 +4,9 @@ A non-profit side project determined to create a community-maintained, comprehen
 # Access the live web app here: 
 https://oghnumericon.appsmith.com/app/ogh-numericon-ehp-v0-1/ehp-calculator-v0-1-6b1eec53c4a413ff499e14c8
 
+# Access the Appsmith web app source code here:
+https://github.com/IModernVerseI/Appsmith_OGH_Numericon.git
+
 # Disclaimer:
 OGH Numericon is an independent, unofficial community project created to analyze and calculate gameplay mechanics in Overgeared Hero.
 It is not affiliated with, endorsed by, or sponsored by 5minlab Corp. or the developers of Overgeared Hero.
